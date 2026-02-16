@@ -1,0 +1,135 @@
+
+body {
+  @apply m-0 p-0 font-[Trebuchet_MS] bg-[#dfeef5];
+}
+
+.Navigation {
+  @apply bg-[#e9432f] flex h-[50px];
+}
+.Navigation strong {
+  @apply text-white ml-10 p-3;
+}
+nav {
+  @apply flex;
+}
+nav a {
+  @apply no-underline text-white ml-5;
+}
+
+.badge,
+.badge1,
+.badge2,
+.badge3 {
+  @apply absolute -top-[2px] bg-[#35a8df] text-white text-xs font-bold px-[2px] rounded-sm text-center;
+}
+.badge { @apply ml-[75px] min-w-[22px]; }
+.badge1 { @apply ml-[57px] min-w-[15px]; }
+.badge2 { @apply ml-[75px] min-w-[18px]; }
+.badge3 { @apply ml-[60px] min-w-[18px]; }
+
+.search {
+  @apply h-[25px] w-[280px] rounded-md border-0 ml-[50px] mt-[10px];
+}
+
+.Left-side {
+  @apply mt-5;
+}
+.por {
+  @apply h-[50px] w-[210px] ml-10;
+}
+.him {
+  @apply h-[60px] w-[60px] rounded-full ml-[112px] -mt-[50px];
+}
+.kali {
+  @apply ml-[80px] -mt-px;
+}
+.bri {
+  @apply ml-[50px] text-[15px];
+}
+.hd {
+  @apply ml-[95px] font-bold text-[#43aee1];
+}
+
+.prof-ratings {
+  @apply ml-10;
+}
+.prof-ratings i {
+  @apply text-[#2da4df] text-lg w-[22px];
+}
+.label {
+  @apply text-base;
+}
+.count {
+  @apply text-[#2da4df] font-bold;
+}
+
+.middle-side {
+  @apply ml-[300px] -mt-[770px];
+}
+.home {
+  @apply bg-white h-[50px] w-[560px];
+}
+.hr3 {
+  @apply ml-5 p-3;
+}
+.post {
+  @apply bg-white h-[142px] w-[560px] mt-3;
+}
+.posi {
+  @apply h-[35px] rounded-full ml-[30px] mt-[10px];
+}
+.jol {
+  @apply text-[#d4d4d4] text-center -mt-[30px];
+}
+.smt {
+  @apply h-[30px] w-[120px] bg-[#86cbec] border-0 rounded-full text-white font-bold ml-[30px] cursor-pointer;
+}
+
+.cards {
+  @apply flex flex-row gap-2 flex-wrap;
+}
+.AIR, .Twa, .INC {
+  @apply h-[200px] w-[180px] bg-white mt-4 rounded-lg shadow;
+}
+.UR {
+  @apply ml-4 bg-[#43aee1] text-white font-bold h-[25px] w-[150px] rounded cursor-pointer;
+}
+
+.exp {
+  @apply bg-white w-[560px] h-[200px] mt-4 rounded-lg;
+}
+.blue-box {
+  @apply h-[20px] w-[120px] ml-[30px] rounded bg-[#2da4df];
+}
+
+.right-side {
+  @apply ml-[880px] -mt-[860px];
+}
+.potrait {
+  @apply bg-white w-[210px] h-[170px];
+}
+.fav-jobs {
+  @apply bg-white w-[220px] h-[70px] ml-[215px] -mt-[170px] rounded-lg shadow;
+}
+.rev {
+  @apply bg-white w-[220px] h-[93px] ml-[215px] mt-2 rounded;
+}
+.Airtel-rwanda {
+  @apply w-[435px] h-[180px] bg-white mt-2 shadow;
+}
+
+.des {
+  @apply bg-white max-w-[425px] p-[5px] text-[#333] mt-2;
+}
+.des h4 {
+  @apply my-4 ml-[30px] font-bold text-[15px];
+}
+.bullet-item {
+  @apply flex items-start ml-[10px] mb-2;
+}
+.bullet-item span {
+  @apply text-[13px] leading-snug text-[#555];
+}
+.Lorem1 {
+  @apply ml-[30px] text-[#555] text-[13px];
+}
